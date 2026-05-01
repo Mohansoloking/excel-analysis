@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card: rgba(255,255,255,0.08);
+  --card-border: rgba(255,255,255,0.15);
+}
+
+.glass {
+  background: black;
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(10px);
+}
+
+.gradient-brand {
+  background-image: linear-gradient(90deg, #6366F1, #8B5CF6, #EC4899);
+}
+
+.gradient-hero {
+  background: radial-gradient(80% 60% at 50% 0%, rgba(99,102,241,0.25) 0%, rgba(99,102,241,0.05) 60%, transparent 100%);
+}
